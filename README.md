@@ -2,7 +2,7 @@
 
 Automated migration tool for migrating from Docker Desktop to Podman on Windows 11, preserving containers, networks, volumes, and all their configurations.
 
-[🇨🇿 Česká verze dokumentace](README_CZ.md)
+**[🚀 Quick Start Guide](QUICKSTART.md)** | [🇨🇿 Česká dokumentace](README_CZ.md) | [🤝 Contributing](CONTRIBUTING.md)
 
 ## 🎯 Features
 

@@ -2,6 +2,8 @@
 
 Tento nástroj automatizuje migraci z Docker Desktop na Podman ve Windows 11, včetně všech kontejnerů, sítí a volumes.
 
+**[🚀 Rychlý start](QUICKSTART.md)** | [🇬🇧 English Documentation](README.md) | [🤝 Přispívání](CONTRIBUTING.md)
+
 ## 📋 Obsah
 
 - [Funkce](#funkce)
