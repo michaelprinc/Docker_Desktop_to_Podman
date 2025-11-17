@@ -1,0 +1,31 @@
+{
+  "timestamp": "20241117_120000",
+  "containers_count": 3,
+  "networks_count": 1,
+  "volumes_count": 3,
+  "containers": [
+    {
+      "name": "postgres-db",
+      "image": "postgres:13",
+      "status": "running"
+    },
+    {
+      "name": "redis-cache",
+      "image": "redis:alpine",
+      "status": "running"
+    },
+    {
+      "name": "nginx-web",
+      "image": "nginx:latest",
+      "status": "running"
+    }
+  ],
+  "networks": [
+    "webapp-network"
+  ],
+  "volumes": [
+    "postgres-data",
+    "redis-data",
+    "nginx-config"
+  ]
+}
