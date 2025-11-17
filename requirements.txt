@@ -1,0 +1,5 @@
+# Requirements for Docker Desktop to Podman Migration Tool
+# Python 3.7+ required
+
+# No external dependencies required - uses only Python standard library
+# The script relies on docker and podman CLI tools being installed on the system
